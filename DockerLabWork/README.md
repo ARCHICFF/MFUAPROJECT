@@ -12,5 +12,5 @@
 |---|----------|------|
 | 1 | Nginx | [Открыть](./first_lab/README.md) |
 | 2 | Welcome to Docker | [Открыть](./WelcomeToDocker/README.MD) |
-| 3 | Adminer | [Открыть](./Adminer/README.MD)|
+| 3 | Adminer | [Открыть](./Adminer/README.md)|
 | 4 |AltInDocker|[Открыть](./AltLinuxDocker/README.md)|
