@@ -1,5 +1,3 @@
-http://localhost:8088
-
 # Docker
 
 Технические термины:

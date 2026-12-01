@@ -58,7 +58,8 @@
 | 📝 [Основы редактирования текста](./Text.md) | Работа с текстовыми файлами          |
 | 🧩 [Markdown](./Markdown.md)                 | Основы языка разметки Markdown       |
 | 💻 [Bash CLI](./BashCLI.md)                  | Работа с Bash через командную строку |
-|🐳 [Docker](./docker.md)                  |Конспект по Docker |
+| 🐳 [Docker](./docker.md)                  |Конспект по Docker |
+| 🐳 [Лабораторные работы по Docker](./DockerLabWork/README.md)|Работы по Docker|
 | 🐧 [Bash Scripting](./Linux/Bash/README.md)  | Написание Bash-скриптов              |
 | 🔀 [Git](./git.md)                           | Система контроля версий Git          |
 | 🌖 [Мой сайт](https://archicff.github.io/mega_syite/) | Мой сайт на html            |
