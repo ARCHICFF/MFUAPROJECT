@@ -169,11 +169,14 @@ docker run -d -p 8081:8080 \
 ```shell
 docker exec -it open-webui ollama pull llama3.2:1b
 ```
+
+![kartinkaair](./img/Skachal.png)
+
 показать установленные модели:
 ```shell
 docker exec -it open-webui ollama list
 ```
-[Открыть чат в браузере](http://localhost:8081)
+[Открыть чат в браузере](http://locaslhost:8081)
 
 Укажите e-mail и придумайте пароль для локального личного кабинета Open WebUI
 
