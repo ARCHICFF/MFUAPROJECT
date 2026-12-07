@@ -199,6 +199,9 @@ docker run -d \
   -v ollama:/root/.ollama \
   ollama/ollama:latest
 ```
+
+![kartinka](./img/docker_run-d.png)
+
 Устанавливаем веб-интерфейс Open WebUI:
 ```shell
 docker run -d \
@@ -210,14 +213,22 @@ docker run -d \
   --link ollama \
   ghcr.io/open-webui/open-webui:main
 ```
+![kartinka](./img/docker_run-dsnowa.png)
+
 Скачать модель
 ```shell
 docker exec -it ollama ollama pull llama3.2
 ```
+
+![kartinka](./img/yraskachal.png)
+
 Посмотреть список скачанных моделей
 ```shell
 docker exec -it ollama ollama list
 ```
+
+![kartinka](./img/Spisok.png)
+
 Удалить модель (если заняла много места)
 ```shell
 docker exec -it ollama ollama rm llama3.2
@@ -260,12 +271,16 @@ success
 
 - [Открываем в браузере http://localhost:81/](http://localhost:81/)
 
+![altkartinka](./img/sait.png)
+
 Укажите e-mail и придумайте пароль для локального личного кабинета Open WebUI
 
 Задайте ей вопрос: "Что ты можешь?"
 
 Если локальная модель не доступна, то приступайте с шагу ниже.
 
+
+![kartinka](./img/neirosLop.png)
 ### Опционально: полная очистка Open WebUI (безопасная)
 
 1. Останавливаем и удаляем контейнер
@@ -274,10 +289,14 @@ docker stop open-webui
 docker rm open-webui
 ```
 
+![kartinka](./img/docker_stop.png)
+
 2. УДАЛЯЕМ том с данными (именно это сбросит кэш и настройки)
 ```shell
 docker volume rm open-webui
 ```
+
+![kartinka](./img/rm.png)
 
 3. Запускаем контейнер заново с чистого листа
 ```shell
@@ -290,11 +309,15 @@ docker run -d \
   --link ollama \
   ghcr.io/open-webui/open-webui:main
 ```
+
+![kartinka](./img/jdem.png)
+
 Подождите 20–30 секунд, чтобы база данных внутри контейнера успела полностью проинициализироваться.
 
 [Снова перейдите по адресу: http://localhost:81](http://localhost:81)
 
 Задайте ей вопрос: "Что ты можешь?"
 
+![kartinka](./img/theend.png)
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

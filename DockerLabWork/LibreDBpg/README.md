@@ -52,7 +52,12 @@ docker builder prune -a
 ```shell
 docker run -p 3000:3000 ghcr.io/libredb/libredb-studio:latest
 ```
+
+![kartinka](./img/docker_run.png)
+
 в консоле вы увидите сгенерированные автоматически e-mail и пароль, которые введёте в Sing In интерфейса приложения в [браузере http://localhost:3000](http://localhost:3000)
+
+![kartinka](./img/saitik.png)
 
 или (альтерантива) с заданными заранее e-mail и пароль (Git-Bash/Linux/WSL 2.0/Mac):
 ```shell
@@ -68,6 +73,8 @@ docker run -d \
 
 [Открыть в браузере http://localhost:3000](http://localhost:3000)
 
+![kartinka](./img/panell.png)
+
 Чтобы выйти из проекта в консоле, выполните `Ctrl+C`
 
 ### 3. Удалить проект
@@ -76,6 +83,8 @@ docker run -d \
 ```shell
 docker ps -a
 ```
+![kartinka](./img/docker_ps.png)
+
 останавливаем его, если запущен
 ```shell
 docker stop имя_контейнера
@@ -84,15 +93,19 @@ docker stop имя_контейнера
 ```shell
 docker rm имя_контейнера
 ```
+![kartinka](./img/docker_rm.png)
+
 получаем имя образа
 ```shell
 docker images
 ```
+![kartinka](./img/pokazimage.png)
+
 и удаляем
 ```shell
 docker image rm ghcr.io/libredb/libredb-studio:latest
 ```
-
+![kartinka](./img/docker_image.png)
 
 ### Полезные ссылки
 

@@ -32,4 +32,4 @@
 | 20 | Файловый обменник | [Открыть](./file_server/README.md) |
 | 21 | Jira | [Открыть](./Jira/README.md)|
 | 22 | Ollama и Open WebUI+Ollama | [Открыть](./Ollama/README.md) |
-| 23 | LibreDB Studio | [Открыть](./LibreDB/README.md) |
+| 23 | LibreDB Studio | [Открыть](./LibreDBpg/README.md) |
